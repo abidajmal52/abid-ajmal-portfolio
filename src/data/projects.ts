@@ -226,44 +226,6 @@ export const projects: Project[] = [
   },
 
   {
-    title: 'AI Face Recognition Attendance System',
-    description:
-      'An AI-powered attendance system that uses facial recognition and computer vision to automate attendance tracking and management.',
-    details:
-      'An AI-powered attendance system designed to automate attendance recording through facial recognition. The project combines Python, OpenCV, and face recognition techniques to identify users and support efficient attendance management.',
-    technologies: [
-      'Python',
-      'OpenCV',
-      'Face Recognition',
-    ],
-    category: 'AI / Computer Vision',
-    live: '',
-    repo: '',
-    repoLabel: 'Source Code',
-    featured: true,
-  },
-
-  {
-    title: 'Emergency Transport Navigation System',
-    description:
-      'A navigation system designed to find shortest emergency transport routes while accounting for blocked roads using graph algorithms and Dijkstra’s shortest-path algorithm.',
-    details:
-      'A shortest-path navigation system designed for emergency transportation. It models roads as a graph and uses Dijkstra’s algorithm to calculate efficient routes while accounting for blocked roads.',
-    technologies: [
-      'C++',
-      'Dijkstra',
-      'Graph Algorithms',
-      'HTML',
-      'JSON',
-    ],
-    category: 'Algorithms / Systems',
-    live: '',
-    repo: 'https://github.com/abidajmal52/city-navigation-system',
-    repoLabel: 'Source Code',
-    featured: true,
-  },
-
-  {
     title: 'LanChat',
     description:
       'A local network chat application focused on real-time communication between users over a LAN using socket-based networking concepts.',
@@ -300,5 +262,43 @@ export const projects: Project[] = [
     repo: 'https://github.com/abidajmal52/bricke-luxury-store',
     repoLabel: 'Source Code',
     featured: true,
+  },
+
+  {
+    title: 'Emergency Transport Navigation System',
+    description:
+      'A navigation system designed to find shortest emergency transport routes while accounting for blocked roads using graph algorithms and Dijkstra’s shortest-path algorithm.',
+    details:
+      'A shortest-path navigation system designed for emergency transportation. It models roads as a graph and uses Dijkstra’s algorithm to calculate efficient routes while accounting for blocked roads.',
+    technologies: [
+      'C++',
+      'Dijkstra',
+      'Graph Algorithms',
+      'HTML',
+      'JSON',
+    ],
+    category: 'Algorithms / Systems',
+    live: '',
+    repo: 'https://github.com/abidajmal52/city-navigation-system',
+    repoLabel: 'Source Code',
+    featured: true,
+  },
+
+  {
+    title: 'AI Face Recognition Attendance System',
+    description:
+      'An AI-powered attendance system that uses facial recognition and computer vision to automate attendance tracking and management.',
+    details:
+      'An AI-powered attendance system designed to automate attendance recording through facial recognition. The project combines Python, OpenCV, and face recognition techniques to identify users and support efficient attendance management.',
+    technologies: [
+      'Python',
+      'OpenCV',
+      'Face Recognition',
+    ],
+    category: 'AI / Computer Vision',
+    live: '',
+    repo: '',
+    repoLabel: 'Source Code',
+    featured: false,
   },
 ]
