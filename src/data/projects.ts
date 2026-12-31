@@ -13,6 +13,26 @@ import hospitalTopology from '../assets/projects/hospital-network/packet-tracer-
 import hospitalServicesPortal from '../assets/projects/hospital-network/services-portal.jpg'
 import hospitalPingVerification from '../assets/projects/hospital-network/ping-verification.jpg'
 
+import nexasProperties from '../assets/projects/nexasestate/properties.png'
+import nexasLanding from '../assets/projects/nexasestate/landing.png'
+import nexasLogin from '../assets/projects/nexasestate/login.png'
+import nexasRegister from '../assets/projects/nexasestate/register.png'
+
+import lanchatChat from '../assets/projects/lanchat/chat.png'
+import lanchatLogin from '../assets/projects/lanchat/login.png'
+import lanchatIp from '../assets/projects/lanchat/ip.png'
+import lanchatPath from '../assets/projects/lanchat/path.png'
+
+import brickeHero from '../assets/projects/bricke/hero.png'
+import brickeDarkMode from '../assets/projects/bricke/dark-mode.png'
+import brickeGame from '../assets/projects/bricke/game.png'
+import brickePopup from '../assets/projects/bricke/popup.png'
+
+import cityNavWeb from '../assets/projects/city-navigation/web-output.png'
+import cityNavBasic from '../assets/projects/city-navigation/web-output-basic.png'
+import cityNavGraph from '../assets/projects/city-navigation/dhaka-graph-plot.png'
+import cityNavExample from '../assets/projects/city-navigation/example-output.jpg'
+
 export interface ProjectImage {
   src: string
   alt: string
@@ -166,6 +186,32 @@ export const projects: Project[] = [
     repo: 'https://github.com/abidajmal52/Nexas_state',
     repoLabel: 'Source Code',
     featured: true,
+    images: [
+      {
+        src: nexasProperties,
+        alt: 'NexasEstate available properties listing grid showing apartments, villas, and commercial spaces',
+        caption:
+          'Available Properties — Property listing grid displaying vacant units, locations, categories, and monthly rent.',
+      },
+      {
+        src: nexasLanding,
+        alt: 'NexasEstate dark landing page with search bar and navigation',
+        caption:
+          'Landing Page — Hero search experience allowing users to browse properties by name or city.',
+      },
+      {
+        src: nexasLogin,
+        alt: 'NexasEstate role-based sign-in screen for Landlord, Tenant, Staff, and Admin',
+        caption:
+          'Role-Based Sign In — Dedicated login views for Landlord, Tenant, Staff, and Admin accounts.',
+      },
+      {
+        src: nexasRegister,
+        alt: 'NexasEstate account registration form for Landlord and Tenant roles',
+        caption:
+          'Account Registration — Onboarding flow for creating new Landlord or Tenant accounts.',
+      },
+    ],
   },
 
   {
@@ -230,18 +276,47 @@ export const projects: Project[] = [
     description:
       'A local network chat application focused on real-time communication between users over a LAN using socket-based networking concepts.',
     details:
-      'A LAN-based chat application focused on real-time communication between connected users. The project explores socket programming, networking concepts, and multithreading for handling communication between multiple clients.',
+      'A LAN-based chat application built with Java Swing and socket programming for real-time messaging over a shared Wi-Fi network. It supports multi-threaded client-server communication, rooms, private messaging, a JSON-based messaging protocol, and SQLite persistence for user data and chat history.',
     technologies: [
-      'C++',
+      'Java',
+      'Java Swing',
       'Socket Programming',
-      'Networking',
       'Multithreading',
+      'SQLite',
+      'JSON',
+      'Maven',
     ],
     category: 'Networking / Systems',
     live: '',
     repo: 'https://github.com/abidajmal52/LanChat',
     repoLabel: 'Source Code',
     featured: true,
+    images: [
+      {
+        src: lanchatChat,
+        alt: 'LanChat main desktop chat window showing rooms, active users, private messaging, and dark mode controls',
+        caption:
+          'Main Chat Workspace — Public chat room with controls to create/join rooms, browse active users, send private messages, and toggle dark mode.',
+      },
+      {
+        src: lanchatLogin,
+        alt: 'LanChat login and sign-up window with server IP, username, and password fields',
+        caption:
+          'Login & Sign Up — Connects clients to the local LAN server IP with persistent authentication.',
+      },
+      {
+        src: lanchatIp,
+        alt: 'LanChat server started dialog showing local IP address and port 5050',
+        caption:
+          'Server Startup Dialog — Displays the active LAN IP address and listening port (5050) for client connections.',
+      },
+      {
+        src: lanchatPath,
+        alt: 'LanChat launcher prompt choosing between Run Server and Run Client',
+        caption:
+          'Application Launcher — Lets users launch either the chat server or a client instance from one interface.',
+      },
+    ],
   },
 
   {
@@ -262,6 +337,32 @@ export const projects: Project[] = [
     repo: 'https://github.com/abidajmal52/bricke-luxury-store',
     repoLabel: 'Source Code',
     featured: true,
+    images: [
+      {
+        src: brickeHero,
+        alt: 'BRICKE Luxury Store hero section with 3D brick model and particle background',
+        caption:
+          'Hero Experience — Interactive 3D brick centerpiece over a dynamic particle network.',
+      },
+      {
+        src: brickeDarkMode,
+        alt: 'BRICKE Luxury Store side-by-side comparison of light and dark theme feature cards',
+        caption:
+          'Light & Dark Modes — Responsive theme switching across the product feature showcase.',
+      },
+      {
+        src: brickeGame,
+        alt: 'BRICKE Luxury Store interactive brick-catching mini-game with live score counter',
+        caption:
+          'Interactive Mini-Game — Browser arcade mini-game where players catch falling luxury bricks.',
+      },
+      {
+        src: brickePopup,
+        alt: 'BRICKE Luxury Store reward modal displaying BRICKE10 discount code',
+        caption:
+          'Reward Modal — Unlocks a promotional discount popup upon completing the mini-game challenge.',
+      },
+    ],
   },
 
   {
@@ -282,6 +383,32 @@ export const projects: Project[] = [
     repo: 'https://github.com/abidajmal52/city-navigation-system',
     repoLabel: 'Source Code',
     featured: true,
+    images: [
+      {
+        src: cityNavWeb,
+        alt: 'Emergency Navigation Simulator web app showing Dhaka road graph and shortest path',
+        caption:
+          'Web Simulator (Dhaka Graph) — Interactive canvas with Dijkstra routing, source/destination selection, and live road-block rerouting.',
+      },
+      {
+        src: cityNavBasic,
+        alt: 'Emergency Navigation Simulator basic numbered node graph view',
+        caption:
+          'Base Graph View — Weighted edge list with interactive Block toggles and step-by-step path cost calculation.',
+      },
+      {
+        src: cityNavGraph,
+        alt: 'GPS latitude and longitude plot of 9 Dhaka areas connected in the navigation graph',
+        caption:
+          'GPS Graph Plot — Coordinate visualization of the 9 Dhaka areas modeled in the JSON road network.',
+      },
+      {
+        src: cityNavExample,
+        alt: 'C++ console output showing dynamic edge blocking and vehicle reaching destination',
+        caption:
+          'C++ Console Simulation — Terminal visualization supporting dynamic edge blocking and live route traversal.',
+      },
+    ],
   },
 
   {
