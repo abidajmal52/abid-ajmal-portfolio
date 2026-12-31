@@ -6,31 +6,80 @@ const skillGroups = [
   {
     number: '01',
     title: 'Frontend Engineering',
-    description: 'Building responsive and interactive web experiences.',
+    description: 'Building responsive, animated, and interactive web experiences.',
     skills: [
       'React',
-      'JavaScript',
+      'Next.js',
       'TypeScript',
+      'JavaScript',
       'HTML',
       'CSS',
       'Tailwind CSS',
+      'Vite',
       'Three.js',
       'GSAP',
+      'Framer Motion',
     ],
   },
   {
     number: '02',
     title: 'Backend Engineering',
-    description: 'Developing application logic and API-driven systems.',
+    description: 'Developing full-stack application logic, auth flows, and APIs.',
     skills: [
+      'Node.js',
+      'Express',
       'Flask',
       'REST APIs',
+      'JWT',
+      'Multer',
+      'JSON Protocol',
     ],
   },
   {
     number: '03',
+    title: 'Databases & Data',
+    description: 'Designing relational and document storage for applications.',
+    skills: [
+      'MongoDB',
+      'Mongoose',
+      'MySQL',
+      'SQLite',
+      'JSON',
+    ],
+  },
+  {
+    number: '04',
+    title: 'Networking & Simulation',
+    description: 'Designing enterprise topologies, routing, and socket communication.',
+    skills: [
+      'Cisco Packet Tracer',
+      'VLSM Subnetting',
+      'VLANs',
+      'Inter-VLAN Routing',
+      'EIGRP',
+      'DHCP / DNS',
+      'NAT / PAT',
+      'ACLs',
+      'Socket Programming',
+    ],
+  },
+  {
+    number: '05',
+    title: 'Security & Forensics',
+    description: 'Implementing authentication safeguards and data-leak attribution.',
+    skills: [
+      'WebAuthn',
+      'Steganography',
+      'Watermarking',
+      'Bcrypt',
+      'SHA-256',
+      '2FA / Access Control',
+    ],
+  },
+  {
+    number: '06',
     title: 'AI / Computer Vision',
-    description: 'Exploring intelligent applications and visual data.',
+    description: 'Exploring intelligent applications and visual data processing.',
     skills: [
       'Python',
       'OpenCV',
@@ -38,35 +87,32 @@ const skillGroups = [
     ],
   },
   {
-    number: '04',
+    number: '07',
     title: 'Programming & Systems',
-    description: 'Applying core programming and systems concepts.',
+    description: 'Applying core programming, desktop UI, and algorithm design.',
     skills: [
       'C',
       'C++',
       'Java',
-      'Socket Programming',
+      'Java Swing',
       'Multithreading',
+      'Graph Algorithms',
+      "Dijkstra's Algorithm",
     ],
   },
   {
-    number: '05',
-    title: 'Databases',
-    description: 'Working with structured application data.',
-    skills: [
-      'MySQL',
-      'SQLite',
-    ],
-  },
-  {
-    number: '06',
-    title: 'Tools',
-    description: 'Tools used throughout development and debugging.',
+    number: '08',
+    title: 'Tools, Cloud & Testing',
+    description: 'Supporting development, verification, and production deployment.',
     skills: [
       'Git',
       'GitHub',
       'VS Code',
       'Chrome DevTools',
+      'Maven',
+      'Vercel',
+      'Netlify',
+      'EP / BVA Testing',
     ],
   },
 ]
@@ -124,9 +170,9 @@ function EngineeringStack() {
           </h2>
 
           <p className="mt-6 max-w-2xl text-base leading-7 text-[var(--text-secondary)] sm:text-lg">
-            A practical collection of technologies and tools I use across
-            web development, AI, computer vision, software systems, and
-            database-driven applications.
+            A practical collection of frameworks, languages, and tools I use
+            across full-stack web development, networking, security, AI,
+            computer vision, systems programming, and databases.
           </p>
         </div>
 
