@@ -3,8 +3,10 @@ import { useEffect, useState } from 'react'
 import { motion } from 'framer-motion'
 import {
   ArrowUpRight,
+  ChevronDown,
   ChevronLeft,
   ChevronRight,
+  ChevronUp,
   Images,
   Maximize2,
   Users,
@@ -17,8 +19,13 @@ function FeaturedProjects() {
     (typeof projects)[number] | null
   >(null)
   const [activeImageIndex, setActiveImageIndex] = useState(0)
+  const [showMore, setShowMore] = useState(false)
 
   const featuredProjects = projects.filter((project) => project.featured)
+  const moreProjects = projects.filter((project) => !project.featured)
+  const visibleProjects = showMore
+    ? [...featuredProjects, ...moreProjects]
+    : featuredProjects
   const selectedImages = selectedProject?.images ?? []
   const activeImage = selectedImages[activeImageIndex] ?? selectedImages[0]
 
@@ -108,7 +115,7 @@ function FeaturedProjects() {
 
         {/* Projects */}
         <div className="mt-16 grid gap-6">
-          {featuredProjects.map((project, index) => {
+          {visibleProjects.map((project, index) => {
             const coverImage = project.images?.[0]
 
             return (
@@ -285,6 +292,30 @@ function FeaturedProjects() {
             )
           })}
         </div>
+
+        {/* Show More / Show Less toggle */}
+        {moreProjects.length > 0 && (
+          <div className="mt-10 flex justify-center">
+            <button
+              type="button"
+              onClick={() => setShowMore((current) => !current)}
+              aria-expanded={showMore}
+              className="inline-flex items-center gap-2 rounded-full border border-[var(--border-light)] bg-[var(--surface)] px-6 py-3 text-sm font-medium text-[var(--text-primary)] transition-all duration-300 hover:border-[var(--text-secondary)] hover:bg-[var(--surface-light)]"
+            >
+              {showMore ? (
+                <>
+                  Show Less Projects
+                  <ChevronUp size={16} />
+                </>
+              ) : (
+                <>
+                  Show More Projects ({moreProjects.length})
+                  <ChevronDown size={16} />
+                </>
+              )}
+            </button>
+          </div>
+        )}
       </div>
 
       {selectedProject && (
